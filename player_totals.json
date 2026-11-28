@@ -136,11 +136,12 @@
         "fa48d73e-447f-4372-a44d-fe0907e9a29a",
         "e57df035-e89f-4c00-b3fe-8a61a17f0f8d",
         "b32f1bef-b733-4bc2-b1d7-9d092d18932e",
-        "1b809703-1f75-4130-a65b-11968fd49a3c"
+        "1b809703-1f75-4130-a65b-11968fd49a3c",
+        "5c8aebaf-273e-4db7-adbf-451dd17ffe30"
       ],
       "since": "2026-10-29",
       "total": 44.5,
-      "wingman_total": 195.2
+      "wingman_total": 198.5
     },
     "76561198435523362": {
       "pending": {},
@@ -511,6 +512,19 @@
           "name": "ULTRADARKSHADOWPROMEGAKILLER777",
           "rating": -6.5,
           "total": -22.8
+        }
+      }
+    },
+    "5c8aebaf-273e-4db7-adbf-451dd17ffe30": {
+      "created": "2026-11-28T22:14:28.939101+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 3.3,
+          "total": 198.5
         }
       }
     },
