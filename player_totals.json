@@ -135,10 +135,11 @@
         "ac50ae2c-548f-480c-b84b-3e6d4706aa8a",
         "fa48d73e-447f-4372-a44d-fe0907e9a29a",
         "e57df035-e89f-4c00-b3fe-8a61a17f0f8d",
-        "b32f1bef-b733-4bc2-b1d7-9d092d18932e"
+        "b32f1bef-b733-4bc2-b1d7-9d092d18932e",
+        "1b809703-1f75-4130-a65b-11968fd49a3c"
       ],
       "since": "2026-10-29",
-      "total": 43.8,
+      "total": 44.5,
       "wingman_total": 195.2
     },
     "76561198435523362": {
@@ -409,6 +410,19 @@
           "name": "Nebunulajokuri777",
           "rating": -7.1,
           "total": -143.2
+        }
+      }
+    },
+    "1b809703-1f75-4130-a65b-11968fd49a3c": {
+      "created": "2026-11-28T22:02:29.101752+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 0.7,
+          "total": 44.5
         }
       }
     },
