@@ -416,19 +416,6 @@
     }
   },
   "scoreboards": {
-    "08b5d373-3cbb-4a75-9366-36de3fcb3c7a": {
-      "created": "2026-11-27T17:39:40.321476+00:00",
-      "map": "de_cbble",
-      "message_id": null,
-      "mode": "wingman",
-      "players": {
-        "76561198983778721": {
-          "name": "Nebunulajokuri777",
-          "rating": -7.1,
-          "total": -143.2
-        }
-      }
-    },
     "1b809703-1f75-4130-a65b-11968fd49a3c": {
       "created": "2026-11-28T22:02:29.101752+00:00",
       "map": "de_dust2",
