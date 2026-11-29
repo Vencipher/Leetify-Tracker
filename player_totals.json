@@ -149,10 +149,11 @@
         "91b192e9-6326-4586-9711-df68398c4b27",
         "c2565cd2-9dec-4c58-82da-00ac1ff024ff",
         "b8918545-943a-469b-9eb0-341aad773a6d",
-        "b5f2c8c0-7397-4f9f-9e11-217d57ed4087"
+        "b5f2c8c0-7397-4f9f-9e11-217d57ed4087",
+        "59f028e7-3c52-414d-b5e8-c68e55438cae"
       ],
       "since": "2026-10-29",
-      "total": 70.2,
+      "total": 67.6,
       "wingman_total": 195.2
     },
     "76561198435523362": {
@@ -550,6 +551,19 @@
           "name": "ULTRADARKSHADOWPROMEGAKILLER777",
           "rating": -6.5,
           "total": -22.8
+        }
+      }
+    },
+    "59f028e7-3c52-414d-b5e8-c68e55438cae": {
+      "created": "2026-11-29T16:10:49.706064+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": -2.6,
+          "total": 67.6
         }
       }
     },
