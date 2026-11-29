@@ -816,19 +816,6 @@
         }
       }
     },
-    "ceb5897e-db5a-470a-a141-87826f391504": {
-      "created": "2026-11-27T18:53:41.437427+00:00",
-      "map": "de_nuke",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198983778721": {
-          "name": "Nebunulajokuri777",
-          "rating": -0.1,
-          "total": 23.7
-        }
-      }
-    },
     "d295e890-5ec6-4553-9685-22cb5ffbd644": {
       "created": "2026-11-27T22:04:55.499962+00:00",
       "map": "de_dust2",
@@ -891,19 +878,6 @@
           "name": "Tudor",
           "rating": -9.7,
           "total": 188.8
-        }
-      }
-    },
-    "f89b9698-26dc-42b3-9b24-680fedb212d8": {
-      "created": "2026-11-27T18:53:41.437296+00:00",
-      "map": "de_dust2",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": 5.4,
-          "total": 18.4
         }
       }
     },
