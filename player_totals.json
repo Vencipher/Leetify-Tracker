@@ -509,24 +509,6 @@
         }
       }
     },
-    "42c90080-745d-4242-b5ad-cc0df37e785c": {
-      "created": "2026-11-27T20:06:56.006111+00:00",
-      "map": "de_ancient",
-      "message_id": "1575966181981167667",
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": 1.1,
-          "total": 19.5
-        },
-        "76561198983778721": {
-          "name": "Nebunulajokuri777",
-          "rating": -6.8,
-          "total": 16.9
-        }
-      }
-    },
     "43f1e913-c689-41b6-b549-5c842e07fbef": {
       "created": "2026-11-29T00:11:28.915469+00:00",
       "map": "de_mirage",
