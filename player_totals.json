@@ -583,19 +583,6 @@
         }
       }
     },
-    "600f05d4-9dfc-4cd9-a033-4a0dda6b78fc": {
-      "created": "2026-11-28T15:10:41.419004+00:00",
-      "map": "de_mirage",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": -1.4,
-          "total": 19.2
-        }
-      }
-    },
     "77a65859-a4ea-42cb-aca4-d123ba7afea5": {
       "created": "2026-11-29T20:57:26.310994+00:00",
       "map": "de_vertigo",
@@ -606,19 +593,6 @@
           "name": "Tudor",
           "rating": 11.4,
           "total": 92.9
-        }
-      }
-    },
-    "7a7d33d8-8b50-4ea9-aa54-80cf2d6eb67f": {
-      "created": "2026-11-28T15:09:31.755446+00:00",
-      "map": "de_dust2",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": 8.5,
-          "total": 20.6
         }
       }
     },
