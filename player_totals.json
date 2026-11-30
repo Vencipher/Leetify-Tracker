@@ -792,19 +792,6 @@
         }
       }
     },
-    "e57df035-e89f-4c00-b3fe-8a61a17f0f8d": {
-      "created": "2026-11-28T20:44:29.219731+00:00",
-      "map": "de_dust2",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": 10.3,
-          "total": 40.1
-        }
-      }
-    },
     "ee3b6b09-48a3-41e2-9ea5-4a3d2b0e78a4": {
       "created": "2026-11-28T22:20:45.311152+00:00",
       "map": "de_inferno",
