@@ -794,19 +794,6 @@
           "total": 130.3
         }
       }
-    },
-    "ee3b6b09-48a3-41e2-9ea5-4a3d2b0e78a4": {
-      "created": "2026-11-28T22:20:45.311152+00:00",
-      "map": "de_inferno",
-      "message_id": null,
-      "mode": "wingman",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": -9.7,
-          "total": 188.8
-        }
-      }
     }
   }
 }
