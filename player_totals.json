@@ -166,10 +166,11 @@
         "9b9ff03a-ef34-4d4c-bb8e-c3dbc506c281",
         "9cd7318a-caf1-496c-a8ee-bcb404dd36ee",
         "32be738d-1812-4e64-85ef-3164c6ae6c26",
-        "86cba6d6-2d44-416a-976e-d8a3419bfcdd"
+        "86cba6d6-2d44-416a-976e-d8a3419bfcdd",
+        "12492e14-ec6c-42ae-ad16-6e25e4ad23bf"
       ],
       "since": "2026-10-29",
-      "total": 135.2,
+      "total": 136.7,
       "wingman_total": 195.2
     },
     "76561198435523362": {
@@ -456,6 +457,19 @@
           "name": "Tudor",
           "rating": 4.3,
           "total": 119.4
+        }
+      }
+    },
+    "12492e14-ec6c-42ae-ad16-6e25e4ad23bf": {
+      "created": "2026-12-01T13:23:24.959458+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 1.5,
+          "total": 136.7
         }
       }
     },
