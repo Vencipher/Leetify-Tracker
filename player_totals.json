@@ -412,11 +412,12 @@
         "6ca619ea-e15f-4c42-aff4-73d414ed13a5",
         "d9c2bd39-8b34-4e79-a57f-3de449050e3d",
         "94d618fd-00fd-40e3-af68-cda910d35396",
-        "6dfb4ca7-69b1-4279-8a01-37007c1f88e9"
+        "6dfb4ca7-69b1-4279-8a01-37007c1f88e9",
+        "4866e046-26e9-4c3b-9615-3f798a2b7754"
       ],
       "since": "2026-10-29",
       "total": 15.7,
-      "wingman_total": -176.1
+      "wingman_total": -186.5
     },
     "76561199033222316": {
       "pending": {},
@@ -473,6 +474,19 @@
           "name": "Tudor",
           "rating": -0.8,
           "total": 183.3
+        }
+      }
+    },
+    "4866e046-26e9-4c3b-9615-3f798a2b7754": {
+      "created": "2026-12-05T22:31:24.857562+00:00",
+      "map": "de_cbble",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": -10.4,
+          "total": -186.5
         }
       }
     },
