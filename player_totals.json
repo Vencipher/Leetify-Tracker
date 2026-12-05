@@ -186,10 +186,11 @@
         "d63c1785-24c3-4d49-9fab-abacb1f7b5da",
         "4bf87348-581f-4814-825e-28bfeecf792b",
         "1204c2c1-26b9-488b-87ab-931d706d3cdc",
-        "703ce591-8d7e-4526-88e3-171b47126f8e"
+        "703ce591-8d7e-4526-88e3-171b47126f8e",
+        "b9dda608-ed57-4358-a267-c5c25553f126"
       ],
       "since": "2026-10-29",
-      "total": 180.8,
+      "total": 179.1,
       "wingman_total": 195.2
     },
     "76561198435523362": {
@@ -407,11 +408,12 @@
         "9ff6d2b5-82d7-4480-a65b-0b6160049df3",
         "e3159253-4060-48fa-8886-25a28af04f0b",
         "6ca619ea-e15f-4c42-aff4-73d414ed13a5",
-        "d9c2bd39-8b34-4e79-a57f-3de449050e3d"
+        "d9c2bd39-8b34-4e79-a57f-3de449050e3d",
+        "94d618fd-00fd-40e3-af68-cda910d35396"
       ],
       "since": "2026-10-29",
       "total": 15.7,
-      "wingman_total": -156.7
+      "wingman_total": -165.8
     },
     "76561199033222316": {
       "pending": {},
@@ -536,6 +538,19 @@
         }
       }
     },
+    "94d618fd-00fd-40e3-af68-cda910d35396": {
+      "created": "2026-12-05T18:23:24.640421+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": -9.1,
+          "total": -165.8
+        }
+      }
+    },
     "9ff6d2b5-82d7-4480-a65b-0b6160049df3": {
       "created": "2026-12-05T15:52:32.314227+00:00",
       "map": "de_cbble",
@@ -559,6 +574,19 @@
           "name": "Nebunulajokuri777",
           "rating": 6.0,
           "total": -162.0
+        }
+      }
+    },
+    "b9dda608-ed57-4358-a267-c5c25553f126": {
+      "created": "2026-12-05T18:23:24.640341+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": -1.7,
+          "total": 179.1
         }
       }
     },
