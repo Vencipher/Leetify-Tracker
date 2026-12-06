@@ -471,19 +471,6 @@
     }
   },
   "scoreboards": {
-    "1204c2c1-26b9-488b-87ab-931d706d3cdc": {
-      "created": "2026-12-04T23:04:29.345982+00:00",
-      "map": "de_mirage",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": -0.8,
-          "total": 183.3
-        }
-      }
-    },
     "2b0c30a5-23ea-4898-8fc0-2255eaa46974": {
       "created": "2026-12-06T01:40:39.890915+00:00",
       "map": "de_mirage",
