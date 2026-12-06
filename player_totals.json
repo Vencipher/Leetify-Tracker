@@ -691,19 +691,6 @@
         }
       }
     },
-    "d63c1785-24c3-4d49-9fab-abacb1f7b5da": {
-      "created": "2026-12-04T22:18:27.493130+00:00",
-      "map": "de_vertigo",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": -0.9,
-          "total": 184.0
-        }
-      }
-    },
     "d9c2bd39-8b34-4e79-a57f-3de449050e3d": {
       "created": "2026-12-05T18:14:24.997300+00:00",
       "map": "de_cbble",
