@@ -551,19 +551,6 @@
         }
       }
     },
-    "94d618fd-00fd-40e3-af68-cda910d35396": {
-      "created": "2026-12-05T18:23:24.640421+00:00",
-      "map": "de_inferno",
-      "message_id": null,
-      "mode": "wingman",
-      "players": {
-        "76561198983778721": {
-          "name": "Nebunulajokuri777",
-          "rating": -9.1,
-          "total": -165.8
-        }
-      }
-    },
     "982e6fce-de44-42ef-b9b7-31b2ebbc0f91": {
       "created": "2026-12-06T23:52:27.701362+00:00",
       "map": "de_mirage",
@@ -600,19 +587,6 @@
           "name": "Tudor",
           "rating": 4.4,
           "total": 187.7
-        }
-      }
-    },
-    "b9dda608-ed57-4358-a267-c5c25553f126": {
-      "created": "2026-12-05T18:23:24.640341+00:00",
-      "map": "de_dust2",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": -1.7,
-          "total": 179.1
         }
       }
     },
