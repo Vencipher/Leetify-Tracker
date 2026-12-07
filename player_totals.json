@@ -501,19 +501,6 @@
         }
       }
     },
-    "65cd6253-5a04-45b7-86b4-23da9f4b6bf1": {
-      "created": "2026-12-05T22:57:23.507567+00:00",
-      "map": "de_dust2",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": 1.5,
-          "total": 179.5
-        }
-      }
-    },
     "982e6fce-de44-42ef-b9b7-31b2ebbc0f91": {
       "created": "2026-12-06T23:52:27.701362+00:00",
       "map": "de_mirage",
