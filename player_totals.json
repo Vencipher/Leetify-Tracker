@@ -3,9 +3,6 @@
     "76561198190033377": {
       "pending": {},
       "seen": [
-        "7f31c06f-372e-4232-8465-21c474a35fb5",
-        "f91c1448-d5d6-415f-82a1-2cf2fbdca933",
-        "7652765d-0af0-41af-8328-30636cb05820",
         "dd703e3b-62a8-40f7-982a-7271c9f0c59c",
         "bd70012a-0acd-4187-9a4d-bc0deca8771b",
         "1804be1a-54aa-4c21-934c-bc306aed655e",
@@ -202,10 +199,13 @@
         "8ff9424f-eb30-4b1c-8ea7-d7e2539fecd7",
         "1c8215b6-f714-4782-b90b-94eaa63986e1",
         "f312aeb5-804e-4faa-b18c-9d4e143b24d5",
-        "efe06c96-781d-4424-a5c5-cb32ef574442"
+        "efe06c96-781d-4424-a5c5-cb32ef574442",
+        "ddc88038-e505-46ad-8e72-c0fc4910d595",
+        "44fd2790-0ec2-4782-9d45-c384697b36fc",
+        "315c3868-1cce-4fd8-95ba-23b66dd372b6"
       ],
       "since": "2026-10-29",
-      "total": 225.5,
+      "total": 229.5,
       "wingman_total": 195.2
     },
     "76561198435523362": {
@@ -491,6 +491,32 @@
         }
       }
     },
+    "315c3868-1cce-4fd8-95ba-23b66dd372b6": {
+      "created": "2026-12-10T00:00:20.731177+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 4.4,
+          "total": 229.5
+        }
+      }
+    },
+    "44fd2790-0ec2-4782-9d45-c384697b36fc": {
+      "created": "2026-12-10T00:00:20.731141+00:00",
+      "map": "de_mirage",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 1.4,
+          "total": 225.1
+        }
+      }
+    },
     "82fe6b13-f51d-461d-a0a3-b0ea2a351adf": {
       "created": "2026-12-08T00:07:26.425205+00:00",
       "map": "de_mirage",
@@ -527,6 +553,19 @@
           "name": "Tudor",
           "rating": -7.4,
           "total": 209.7
+        }
+      }
+    },
+    "ddc88038-e505-46ad-8e72-c0fc4910d595": {
+      "created": "2026-12-10T00:00:20.731094+00:00",
+      "map": "de_mirage",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": -1.8,
+          "total": 223.7
         }
       }
     },
