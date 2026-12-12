@@ -528,32 +528,6 @@
         }
       }
     },
-    "315c3868-1cce-4fd8-95ba-23b66dd372b6": {
-      "created": "2026-12-10T00:00:20.731177+00:00",
-      "map": "de_dust2",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": 4.4,
-          "total": 229.5
-        }
-      }
-    },
-    "44fd2790-0ec2-4782-9d45-c384697b36fc": {
-      "created": "2026-12-10T00:00:20.731141+00:00",
-      "map": "de_mirage",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": 1.4,
-          "total": 225.1
-        }
-      }
-    },
     "614bc0d1-03ca-43e8-9619-f2eab6868906": {
       "created": "2026-12-11T00:01:09.089079+00:00",
       "map": "de_mirage",
@@ -600,19 +574,6 @@
           "name": "Nebunulajokuri777",
           "rating": -2.5,
           "total": 13.2
-        }
-      }
-    },
-    "ddc88038-e505-46ad-8e72-c0fc4910d595": {
-      "created": "2026-12-10T00:00:20.731094+00:00",
-      "map": "de_mirage",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": -1.8,
-          "total": 223.7
         }
       }
     },
