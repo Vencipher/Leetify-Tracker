@@ -441,11 +441,12 @@
         "51b48812-e938-4599-a2e7-62f4f1cb2b2a",
         "5bd61066-08ff-4e01-8278-9089fabc5ab3",
         "56fff234-4091-4140-bb91-f7ca45f557e2",
-        "b25596cc-5aeb-4203-8db0-42949d1328ad"
+        "b25596cc-5aeb-4203-8db0-42949d1328ad",
+        "7244fed3-bced-4663-b9ce-5568fea201c4"
       ],
       "since": "2026-10-29",
       "total": 13.2,
-      "wingman_total": -174.3
+      "wingman_total": -159.2
     },
     "76561199033222316": {
       "pending": {},
@@ -572,6 +573,19 @@
           "name": "Nebunulajokuri777",
           "rating": 9.0,
           "total": -179.4
+        }
+      }
+    },
+    "7244fed3-bced-4663-b9ce-5568fea201c4": {
+      "created": "2026-12-13T18:58:26.092673+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": 15.1,
+          "total": -159.2
         }
       }
     },
