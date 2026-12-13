@@ -444,11 +444,13 @@
         "b25596cc-5aeb-4203-8db0-42949d1328ad",
         "7244fed3-bced-4663-b9ce-5568fea201c4",
         "8d3192f0-3aca-44f4-819a-f88ed59dd034",
-        "fb10fdec-c5e7-4d13-bf06-643a7ccc3083"
+        "fb10fdec-c5e7-4d13-bf06-643a7ccc3083",
+        "4088f1f4-0612-4de1-a221-4b80269ffd68",
+        "8e6e8aaa-0946-4239-9136-1d8eeb6e6cd5"
       ],
       "since": "2026-10-29",
       "total": 13.2,
-      "wingman_total": -173.4
+      "wingman_total": -169.3
     },
     "76561199033222316": {
       "pending": {},
@@ -506,6 +508,19 @@
           "name": "Tudor",
           "rating": -3.1,
           "total": 248.9
+        }
+      }
+    },
+    "4088f1f4-0612-4de1-a221-4b80269ffd68": {
+      "created": "2026-12-13T19:50:43.895713+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": -9.8,
+          "total": -183.2
         }
       }
     },
@@ -610,6 +625,19 @@
           "name": "Nebunulajokuri777",
           "rating": -5.3,
           "total": -164.5
+        }
+      }
+    },
+    "8e6e8aaa-0946-4239-9136-1d8eeb6e6cd5": {
+      "created": "2026-12-13T19:50:43.895754+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": 13.9,
+          "total": -169.3
         }
       }
     },
