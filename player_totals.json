@@ -464,10 +464,11 @@
         "ba67a0d4-b29c-422a-bd18-5f6974fd80ee",
         "f4a55530-d153-4f1e-9e86-0bec29644c06",
         "6bb97da1-9d15-4697-90ea-aa5f202a3f73",
-        "d18a53e7-2ca7-4ecb-a69b-dc73c8d0352b"
+        "d18a53e7-2ca7-4ecb-a69b-dc73c8d0352b",
+        "7fe1d2c1-b323-461a-b353-9a4715f65247"
       ],
       "since": "2026-10-29",
-      "total": 40.1,
+      "total": 46.3,
       "wingman_total": -217.8
     },
     "76561199033222316": {
@@ -674,6 +675,19 @@
           "name": "Nebunulajokuri777",
           "rating": -7.7,
           "total": -199.1
+        }
+      }
+    },
+    "7fe1d2c1-b323-461a-b353-9a4715f65247": {
+      "created": "2026-12-15T20:07:28.407606+00:00",
+      "map": "de_anubis",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": 6.2,
+          "total": 46.3
         }
       }
     },
