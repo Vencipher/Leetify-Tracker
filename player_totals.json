@@ -453,11 +453,12 @@
         "1884f59a-50b8-47db-bbce-7f5749d65b5c",
         "7b2744cf-cad4-4fa1-a8ae-9cb20ef30fe1",
         "5fba47e8-d5aa-4a69-b1bb-34b3142c5573",
-        "016072ba-d1e6-49e9-a8b8-18a01c1614b4"
+        "016072ba-d1e6-49e9-a8b8-18a01c1614b4",
+        "3adec0fa-4010-4c90-bc68-2186333e867b"
       ],
       "since": "2026-10-29",
       "total": 17.6,
-      "wingman_total": -211.2
+      "wingman_total": -202.8
     },
     "76561199033222316": {
       "pending": {},
@@ -541,6 +542,19 @@
           "name": "Tudor",
           "rating": -0.7,
           "total": 256.6
+        }
+      }
+    },
+    "3adec0fa-4010-4c90-bc68-2186333e867b": {
+      "created": "2026-12-15T10:59:26.814016+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": 8.4,
+          "total": -202.8
         }
       }
     },
