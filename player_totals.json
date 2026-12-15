@@ -3,7 +3,6 @@
     "76561198190033377": {
       "pending": {},
       "seen": [
-        "e6610f14-3471-48f7-bcfd-2d7e3a2e2bae",
         "e280481d-c15f-4e9b-8a85-de6cc98c7159",
         "891d8346-5ead-48b6-bcba-832417c35b89",
         "c6e22cd2-8a51-45b5-bfe4-0564f7cdf383",
@@ -202,10 +201,11 @@
         "3e83ef19-2687-4e82-847c-876558cb9186",
         "3db69adf-8fb2-4f89-9523-4b309321e65b",
         "ca4492a4-6261-438d-8f69-7a227e3ab77f",
-        "78a6fa69-9bd4-4dda-afe7-784cf81e029f"
+        "78a6fa69-9bd4-4dda-afe7-784cf81e029f",
+        "ee40d805-07bb-45a6-8d41-03bea9661403"
       ],
       "since": "2026-10-29",
-      "total": 266.3,
+      "total": 271.6,
       "wingman_total": 195.2
     },
     "76561198435523362": {
@@ -804,6 +804,19 @@
           "name": "Nebunulajokuri777",
           "rating": -15.5,
           "total": -188.4
+        }
+      }
+    },
+    "ee40d805-07bb-45a6-8d41-03bea9661403": {
+      "created": "2026-12-15T01:01:26.113229+00:00",
+      "map": "de_mirage",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 5.3,
+          "total": 271.6
         }
       }
     },
