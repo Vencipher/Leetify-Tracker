@@ -3,7 +3,6 @@
     "76561198190033377": {
       "pending": {},
       "seen": [
-        "e280481d-c15f-4e9b-8a85-de6cc98c7159",
         "891d8346-5ead-48b6-bcba-832417c35b89",
         "c6e22cd2-8a51-45b5-bfe4-0564f7cdf383",
         "10920f43-0f7c-4da4-8524-1c3e825b6e90",
@@ -202,10 +201,11 @@
         "3db69adf-8fb2-4f89-9523-4b309321e65b",
         "ca4492a4-6261-438d-8f69-7a227e3ab77f",
         "78a6fa69-9bd4-4dda-afe7-784cf81e029f",
-        "ee40d805-07bb-45a6-8d41-03bea9661403"
+        "ee40d805-07bb-45a6-8d41-03bea9661403",
+        "8ab7a867-43bd-49f1-8b13-d3c6f3a9ba0a"
       ],
       "since": "2026-10-29",
-      "total": 271.6,
+      "total": 269.0,
       "wingman_total": 195.2
     },
     "76561198435523362": {
@@ -465,10 +465,12 @@
         "f4a55530-d153-4f1e-9e86-0bec29644c06",
         "6bb97da1-9d15-4697-90ea-aa5f202a3f73",
         "d18a53e7-2ca7-4ecb-a69b-dc73c8d0352b",
-        "7fe1d2c1-b323-461a-b353-9a4715f65247"
+        "7fe1d2c1-b323-461a-b353-9a4715f65247",
+        "d28ac78a-1dad-4289-918e-b2a6eee88277",
+        "9294e80c-4bbb-469e-9e89-a6bcd9ddecc0"
       ],
       "since": "2026-10-29",
-      "total": 46.3,
+      "total": 49.5,
       "wingman_total": -217.8
     },
     "76561199033222316": {
@@ -691,6 +693,32 @@
         }
       }
     },
+    "8ab7a867-43bd-49f1-8b13-d3c6f3a9ba0a": {
+      "created": "2026-12-16T00:00:02.783950+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": -2.6,
+          "total": 269.0
+        }
+      }
+    },
+    "9294e80c-4bbb-469e-9e89-a6bcd9ddecc0": {
+      "created": "2026-12-16T00:00:02.784096+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": 0.3,
+          "total": 49.5
+        }
+      }
+    },
     "9efd25d1-1e61-457c-9ace-25a0017780fd": {
       "created": "2026-12-14T00:00:01.568925+00:00",
       "map": "de_mirage",
@@ -771,6 +799,19 @@
           "name": "Nebunulajokuri777",
           "rating": 12.8,
           "total": 40.1
+        }
+      }
+    },
+    "d28ac78a-1dad-4289-918e-b2a6eee88277": {
+      "created": "2026-12-16T00:00:02.784052+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": 2.9,
+          "total": 49.2
         }
       }
     },
