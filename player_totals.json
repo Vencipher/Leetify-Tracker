@@ -348,11 +348,12 @@
         "9f727041-e521-4c82-b137-4d62931ab033",
         "1f3143b9-e12b-4c03-a2b3-18b7f1b52111",
         "f4a55530-d153-4f1e-9e86-0bec29644c06",
-        "6bb97da1-9d15-4697-90ea-aa5f202a3f73"
+        "6bb97da1-9d15-4697-90ea-aa5f202a3f73",
+        "06d9f83a-3cf7-4fde-ae97-a7cf42f1ea99"
       ],
       "since": "2026-10-29",
       "total": -17.9,
-      "wingman_total": 2.1
+      "wingman_total": 19.4
     },
     "76561198983778721": {
       "pending": {},
@@ -467,7 +468,8 @@
         "d18a53e7-2ca7-4ecb-a69b-dc73c8d0352b",
         "7fe1d2c1-b323-461a-b353-9a4715f65247",
         "d28ac78a-1dad-4289-918e-b2a6eee88277",
-        "9294e80c-4bbb-469e-9e89-a6bcd9ddecc0"
+        "9294e80c-4bbb-469e-9e89-a6bcd9ddecc0",
+        "06d9f83a-3cf7-4fde-ae97-a7cf42f1ea99"
       ],
       "since": "2026-10-29",
       "total": 49.5,
@@ -529,6 +531,24 @@
           "name": "Nebunulajokuri777",
           "rating": -12.1,
           "total": -211.2
+        }
+      }
+    },
+    "06d9f83a-3cf7-4fde-ae97-a7cf42f1ea99": {
+      "created": "2026-12-16T18:06:34.910285+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198838107739": {
+          "name": "ULTRADARKSHADOWPROMEGAKILLER777",
+          "rating": 17.3,
+          "total": 19.4
+        },
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": 0.0,
+          "total": -217.8
         }
       }
     },
