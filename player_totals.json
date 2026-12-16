@@ -473,10 +473,11 @@
         "9294e80c-4bbb-469e-9e89-a6bcd9ddecc0",
         "06d9f83a-3cf7-4fde-ae97-a7cf42f1ea99",
         "d5620ada-7a9a-431d-a7c1-df4e61118b43",
-        "353155e7-e428-4db8-b387-476008ddd084"
+        "353155e7-e428-4db8-b387-476008ddd084",
+        "9f250653-3d6f-41ee-b699-afdc8842025c"
       ],
       "since": "2026-10-29",
-      "total": 49.5,
+      "total": 45.7,
       "wingman_total": -199.8
     },
     "76561199033222316": {
@@ -719,6 +720,19 @@
           "name": "Nebunulajokuri777",
           "rating": 0.3,
           "total": 49.5
+        }
+      }
+    },
+    "9f250653-3d6f-41ee-b699-afdc8842025c": {
+      "created": "2026-12-16T19:08:29.941080+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": -3.8,
+          "total": 45.7
         }
       }
     },
