@@ -3,9 +3,6 @@
     "76561198190033377": {
       "pending": {},
       "seen": [
-        "c6e22cd2-8a51-45b5-bfe4-0564f7cdf383",
-        "10920f43-0f7c-4da4-8524-1c3e825b6e90",
-        "f7d9b4e4-6a97-4753-be59-c733edf80547",
         "36c9a903-1ac5-486a-be08-4eeab7d4b91a",
         "e8e94070-d2ea-4029-81e7-1de8ce0f7eaf",
         "a9687447-db4b-47a8-bd65-7c9af470daa4",
@@ -202,10 +199,13 @@
         "78a6fa69-9bd4-4dda-afe7-784cf81e029f",
         "ee40d805-07bb-45a6-8d41-03bea9661403",
         "8ab7a867-43bd-49f1-8b13-d3c6f3a9ba0a",
-        "6238b2ea-f5e1-4aba-a99a-a25557c7f3c2"
+        "6238b2ea-f5e1-4aba-a99a-a25557c7f3c2",
+        "36a9d6fd-e094-438d-b3d5-0d3c2d53c77b",
+        "4f292e1a-989e-4ad8-844c-5f1765cd74ac",
+        "8b2d3edd-d9b7-4e4d-b5fa-4f1c9abc0c03"
       ],
       "since": "2026-10-29",
-      "total": 271.6,
+      "total": 266.6,
       "wingman_total": 195.2
     },
     "76561198435523362": {
@@ -588,6 +588,19 @@
         }
       }
     },
+    "36a9d6fd-e094-438d-b3d5-0d3c2d53c77b": {
+      "created": "2026-12-17T00:00:16.773127+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": -6.7,
+          "total": 264.9
+        }
+      }
+    },
     "3adec0fa-4010-4c90-bc68-2186333e867b": {
       "created": "2026-12-15T10:59:26.814016+00:00",
       "map": "de_inferno",
@@ -611,6 +624,19 @@
           "name": "Tudor",
           "rating": 6.1,
           "total": 270.5
+        }
+      }
+    },
+    "4f292e1a-989e-4ad8-844c-5f1765cd74ac": {
+      "created": "2026-12-17T00:00:16.773176+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": -4.6,
+          "total": 260.3
         }
       }
     },
@@ -707,6 +733,19 @@
           "name": "Tudor",
           "rating": -2.6,
           "total": 269.0
+        }
+      }
+    },
+    "8b2d3edd-d9b7-4e4d-b5fa-4f1c9abc0c03": {
+      "created": "2026-12-17T00:00:16.773215+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 6.3,
+          "total": 266.6
         }
       }
     },
