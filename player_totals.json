@@ -528,24 +528,6 @@
     }
   },
   "scoreboards": {
-    "06d9f83a-3cf7-4fde-ae97-a7cf42f1ea99": {
-      "created": "2026-12-16T18:06:34.910285+00:00",
-      "map": "de_inferno",
-      "message_id": "1582821266237161473",
-      "mode": "wingman",
-      "players": {
-        "76561198838107739": {
-          "name": "ULTRADARKSHADOWPROMEGAKILLER777",
-          "rating": 17.3,
-          "total": 19.4
-        },
-        "76561198983778721": {
-          "name": "Nebunulajokuri777",
-          "rating": 0.0,
-          "total": -217.8
-        }
-      }
-    },
     "353155e7-e428-4db8-b387-476008ddd084": {
       "created": "2026-12-16T19:07:26.821249+00:00",
       "map": "de_inferno",
