@@ -506,10 +506,11 @@
         "36578aeb-9bce-4c58-99bb-e79f2ec4b4b1",
         "7571a251-382f-408c-ab22-26a6a2f60d1c",
         "4fce5b37-c9aa-429b-ae9b-93d1ca6732a4",
-        "26db52bb-b91b-4b49-939e-5dcd62c50b0b"
+        "26db52bb-b91b-4b49-939e-5dcd62c50b0b",
+        "6a565dd2-7656-442e-acf0-ae477b158957"
       ],
       "since": "2026-10-29",
-      "total": 40.8,
+      "total": 42.4,
       "wingman_total": 28.1
     },
     "76561199226839952": {
@@ -593,6 +594,19 @@
           "name": "Tudor",
           "rating": -2.8,
           "total": 295.4
+        }
+      }
+    },
+    "6a565dd2-7656-442e-acf0-ae477b158957": {
+      "created": "2026-12-20T17:02:44.903217+00:00",
+      "map": "de_nuke",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": 1.6,
+          "total": 42.4
         }
       }
     },
