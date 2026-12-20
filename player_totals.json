@@ -571,19 +571,6 @@
         }
       }
     },
-    "4fce5b37-c9aa-429b-ae9b-93d1ca6732a4": {
-      "created": "2026-12-18T19:44:33.016496+00:00",
-      "map": "de_inferno",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561199033222316": {
-          "name": "Bendeac Adevaratu",
-          "rating": -2.9,
-          "total": 40.2
-        }
-      }
-    },
     "63099336-3fea-403b-8756-8680463ee2b4": {
       "created": "2026-12-19T05:51:24.279086+00:00",
       "map": "de_mirage",
