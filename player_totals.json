@@ -609,19 +609,6 @@
           "total": 4.8
         }
       }
-    },
-    "fbe50c57-4efd-4db2-9b85-f02840ed3604": {
-      "created": "2026-12-19T20:34:32.228581+00:00",
-      "map": "de_vertigo",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": 18.2,
-          "total": 348.7
-        }
-      }
     }
   }
 }
