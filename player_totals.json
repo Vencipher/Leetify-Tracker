@@ -558,19 +558,6 @@
         }
       }
     },
-    "6a565dd2-7656-442e-acf0-ae477b158957": {
-      "created": "2026-12-20T17:02:44.903217+00:00",
-      "map": "de_nuke",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561199033222316": {
-          "name": "Bendeac Adevaratu",
-          "rating": 1.6,
-          "total": 42.4
-        }
-      }
-    },
     "7fe1a34f-b2d1-4c91-8b07-39110650827f": {
       "created": "2026-12-21T00:00:11.303093+00:00",
       "map": "de_dust2",
