@@ -3,8 +3,6 @@
     "76561198190033377": {
       "pending": {},
       "seen": [
-        "7f28b8ce-be91-4ed7-8586-230ecc333456",
-        "52471948-6c71-4a99-9b06-3ac386e2f1c2",
         "5ab08a80-cb95-47ea-bdba-b47de202733e",
         "6de9f138-3a3b-4838-a030-30bf5f30bd84",
         "cf9118df-c9b6-499d-b617-3f7460f3099b",
@@ -202,10 +200,12 @@
         "ea5213ba-c59a-470e-a0ad-69522a1f66c0",
         "e1e51631-2112-4362-b9f3-5b8f7ecb8f3a",
         "95948a1c-974a-4534-83a3-5e8ac9825550",
-        "392048b4-ba5c-40cd-8ec5-009c6cf75221"
+        "392048b4-ba5c-40cd-8ec5-009c6cf75221",
+        "2f719f80-f5ec-4bed-b1d8-cce57adad537",
+        "4c415f4c-3e47-49a5-9318-0c81077c14b1"
       ],
       "since": "2026-10-29",
-      "total": 370.6,
+      "total": 357.0,
       "wingman_total": 195.2
     },
     "76561198435523362": {
@@ -507,10 +507,11 @@
         "7571a251-382f-408c-ab22-26a6a2f60d1c",
         "4fce5b37-c9aa-429b-ae9b-93d1ca6732a4",
         "26db52bb-b91b-4b49-939e-5dcd62c50b0b",
-        "6a565dd2-7656-442e-acf0-ae477b158957"
+        "6a565dd2-7656-442e-acf0-ae477b158957",
+        "1c056a23-5a6e-44a1-adf9-98998df47fa8"
       ],
       "since": "2026-10-29",
-      "total": 42.4,
+      "total": 43.8,
       "wingman_total": 28.1
     },
     "76561199226839952": {
@@ -532,6 +533,32 @@
     }
   },
   "scoreboards": {
+    "1c056a23-5a6e-44a1-adf9-98998df47fa8": {
+      "created": "2026-12-23T00:00:25.412130+00:00",
+      "map": "de_ancient",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": 1.4,
+          "total": 43.8
+        }
+      }
+    },
+    "2f719f80-f5ec-4bed-b1d8-cce57adad537": {
+      "created": "2026-12-23T00:00:25.412014+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": -7.8,
+          "total": 362.8
+        }
+      }
+    },
     "392048b4-ba5c-40cd-8ec5-009c6cf75221": {
       "created": "2026-12-22T00:00:06.918320+00:00",
       "map": "de_dust2",
@@ -545,42 +572,16 @@
         }
       }
     },
-    "63ed7ebd-9bb2-48c5-8f9c-fb45d5bac4b3": {
-      "created": "2026-12-21T00:00:11.303049+00:00",
-      "map": "de_dust2",
+    "4c415f4c-3e47-49a5-9318-0c81077c14b1": {
+      "created": "2026-12-23T00:00:25.412067+00:00",
+      "map": "de_mirage",
       "message_id": null,
       "mode": "standard",
       "players": {
         "76561198190033377": {
           "name": "Tudor",
-          "rating": 3.9,
-          "total": 352.6
-        }
-      }
-    },
-    "7fe1a34f-b2d1-4c91-8b07-39110650827f": {
-      "created": "2026-12-21T00:00:11.303093+00:00",
-      "map": "de_dust2",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": 5.9,
-          "total": 358.5
-        }
-      }
-    },
-    "82c28114-0c49-467c-9c32-064eecce66c7": {
-      "created": "2026-12-21T00:00:11.303125+00:00",
-      "map": "de_dust2",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": 5.2,
-          "total": 363.7
+          "rating": -5.8,
+          "total": 357.0
         }
       }
     },
