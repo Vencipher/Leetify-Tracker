@@ -360,11 +360,13 @@
         "88517e04-2f5a-427d-8596-97821a0554ba",
         "44918cf5-8cf8-477c-958e-d6bb4c7f4678",
         "0e45710c-afec-4d09-89e0-2a77930a1a70",
-        "517bae56-f892-4be6-a5a4-52e61364b86b"
+        "517bae56-f892-4be6-a5a4-52e61364b86b",
+        "147be883-174d-4933-b265-eea6e05afdd3",
+        "97892b57-4939-49f1-96bd-d4c19d8823f3"
       ],
       "since": "2026-10-29",
       "total": -19.2,
-      "wingman_total": -3.2
+      "wingman_total": 38.9
     },
     "76561198983778721": {
       "pending": {},
@@ -571,6 +573,19 @@
         }
       }
     },
+    "147be883-174d-4933-b265-eea6e05afdd3": {
+      "created": "2026-12-26T00:25:38.275434+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198838107739": {
+          "name": "ULTRADARKSHADOWPROMEGAKILLER777",
+          "rating": 32.0,
+          "total": 28.8
+        }
+      }
+    },
     "25635b68-b465-4b73-86ac-0824748926d9": {
       "created": "2026-12-25T02:51:02.635784+00:00",
       "map": "de_dust2",
@@ -708,6 +723,19 @@
           "name": "ULTRADARKSHADOWPROMEGAKILLER777",
           "rating": -21.1,
           "total": -16.3
+        }
+      }
+    },
+    "97892b57-4939-49f1-96bd-d4c19d8823f3": {
+      "created": "2026-12-26T00:25:38.275476+00:00",
+      "map": "de_nuke",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198838107739": {
+          "name": "ULTRADARKSHADOWPROMEGAKILLER777",
+          "rating": 10.1,
+          "total": 38.9
         }
       }
     },
