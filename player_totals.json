@@ -3,7 +3,6 @@
     "76561198190033377": {
       "pending": {},
       "seen": [
-        "fe6bf983-d980-4f04-9274-b9e2f3fa81bd",
         "092e3845-80c7-45c1-b62c-0425d2f7a508",
         "a5dfb34b-ea52-40e0-9e3f-ff71827128bc",
         "a69c1008-643d-41ac-8449-31a2c5880a2f",
@@ -202,11 +201,12 @@
         "8b6edb16-5fac-462f-a53b-c3059b8b9aca",
         "feb56a3d-104b-4173-8d06-c8b2812abc91",
         "694da53f-e687-45ab-badc-a19e3c47d361",
-        "cdf7b457-660e-40de-8209-e9266f73b738"
+        "cdf7b457-660e-40de-8209-e9266f73b738",
+        "07da00ce-a587-4739-adf4-c2c42f774228"
       ],
       "since": "2026-10-29",
       "total": 440.6,
-      "wingman_total": 193.9
+      "wingman_total": 184.3
     },
     "76561198435523362": {
       "pending": {},
@@ -323,11 +323,12 @@
         "531257f7-abae-4ee9-974f-1ad53222681d",
         "f22ac07c-e23a-49fb-a757-0be1bd31f1d1",
         "cbb21c0c-2701-4dbe-aded-aae4235fdaa2",
-        "8657758e-cd08-4b05-8564-9af1887781fc"
+        "8657758e-cd08-4b05-8564-9af1887781fc",
+        "07da00ce-a587-4739-adf4-c2c42f774228"
       ],
       "since": "2026-10-29",
       "total": 2.1,
-      "wingman_total": -8.9
+      "wingman_total": -5.2
     },
     "76561198838107739": {
       "pending": {},
@@ -543,6 +544,24 @@
     }
   },
   "scoreboards": {
+    "07da00ce-a587-4739-adf4-c2c42f774228": {
+      "created": "2026-12-26T20:28:33.436664+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": -9.6,
+          "total": 184.3
+        },
+        "76561198435523362": {
+          "name": "Siddoru",
+          "rating": 3.7,
+          "total": -5.2
+        }
+      }
+    },
     "09541caa-a903-4424-b5df-5bae8a891a7d": {
       "created": "2026-12-26T00:26:32.962964+00:00",
       "map": "de_inferno",
