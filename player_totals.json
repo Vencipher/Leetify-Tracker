@@ -840,19 +840,6 @@
           "total": 5.4
         }
       }
-    },
-    "fd9e248d-9554-498e-af18-098329898030": {
-      "created": "2026-12-24T03:19:44.425077+00:00",
-      "map": "de_mirage",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": -4.3,
-          "total": 376.9
-        }
-      }
     }
   }
 }
