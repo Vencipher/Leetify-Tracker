@@ -3,7 +3,6 @@
     "76561198190033377": {
       "pending": {},
       "seen": [
-        "a0247a72-979d-4b50-856b-1aa25cd29db8",
         "fe5185f6-ee36-4c1b-a127-0b7dacac030f",
         "fe6bf983-d980-4f04-9274-b9e2f3fa81bd",
         "092e3845-80c7-45c1-b62c-0425d2f7a508",
@@ -202,10 +201,11 @@
         "839289e4-1166-4990-a37e-04d925652630",
         "b8378344-9cb7-4e7d-832f-2f5d2bf2c1ee",
         "8b6edb16-5fac-462f-a53b-c3059b8b9aca",
-        "feb56a3d-104b-4173-8d06-c8b2812abc91"
+        "feb56a3d-104b-4173-8d06-c8b2812abc91",
+        "694da53f-e687-45ab-badc-a19e3c47d361"
       ],
       "since": "2026-10-29",
-      "total": 431.7,
+      "total": 434.4,
       "wingman_total": 193.9
     },
     "76561198435523362": {
@@ -654,6 +654,19 @@
           "name": "ULTRADARKSHADOWPROMEGAKILLER777",
           "rating": 16.7,
           "total": -3.2
+        }
+      }
+    },
+    "694da53f-e687-45ab-badc-a19e3c47d361": {
+      "created": "2026-12-26T19:42:38.143344+00:00",
+      "map": "de_mirage",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 2.7,
+          "total": 434.4
         }
       }
     },
