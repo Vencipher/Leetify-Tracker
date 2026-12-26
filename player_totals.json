@@ -3,7 +3,6 @@
     "76561198190033377": {
       "pending": {},
       "seen": [
-        "fe5185f6-ee36-4c1b-a127-0b7dacac030f",
         "fe6bf983-d980-4f04-9274-b9e2f3fa81bd",
         "092e3845-80c7-45c1-b62c-0425d2f7a508",
         "a5dfb34b-ea52-40e0-9e3f-ff71827128bc",
@@ -202,10 +201,11 @@
         "b8378344-9cb7-4e7d-832f-2f5d2bf2c1ee",
         "8b6edb16-5fac-462f-a53b-c3059b8b9aca",
         "feb56a3d-104b-4173-8d06-c8b2812abc91",
-        "694da53f-e687-45ab-badc-a19e3c47d361"
+        "694da53f-e687-45ab-badc-a19e3c47d361",
+        "cdf7b457-660e-40de-8209-e9266f73b738"
       ],
       "since": "2026-10-29",
-      "total": 434.4,
+      "total": 440.6,
       "wingman_total": 193.9
     },
     "76561198435523362": {
@@ -807,6 +807,19 @@
           "name": "Siddoru",
           "rating": 2.6,
           "total": 8.0
+        }
+      }
+    },
+    "cdf7b457-660e-40de-8209-e9266f73b738": {
+      "created": "2026-12-26T20:13:32.348589+00:00",
+      "map": "de_mirage",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 6.2,
+          "total": 440.6
         }
       }
     },
