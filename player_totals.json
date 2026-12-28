@@ -370,11 +370,12 @@
         "517bae56-f892-4be6-a5a4-52e61364b86b",
         "147be883-174d-4933-b265-eea6e05afdd3",
         "97892b57-4939-49f1-96bd-d4c19d8823f3",
-        "09541caa-a903-4424-b5df-5bae8a891a7d"
+        "09541caa-a903-4424-b5df-5bae8a891a7d",
+        "cf0ce288-a2fd-4710-8236-b21adf4d0831"
       ],
       "since": "2026-10-29",
       "total": -19.2,
-      "wingman_total": 33.0
+      "wingman_total": 15.2
     },
     "76561198983778721": {
       "pending": {},
@@ -494,11 +495,12 @@
         "d5620ada-7a9a-431d-a7c1-df4e61118b43",
         "353155e7-e428-4db8-b387-476008ddd084",
         "9f250653-3d6f-41ee-b699-afdc8842025c",
-        "76567b86-9fff-47d3-9ad7-7fb3c20d3733"
+        "76567b86-9fff-47d3-9ad7-7fb3c20d3733",
+        "cf0ce288-a2fd-4710-8236-b21adf4d0831"
       ],
       "since": "2026-10-29",
       "total": 45.7,
-      "wingman_total": -221.3
+      "wingman_total": -231.1
     },
     "76561199033222316": {
       "pending": {},
@@ -815,6 +817,24 @@
           "name": "Tudor",
           "rating": 6.2,
           "total": 440.6
+        }
+      }
+    },
+    "cf0ce288-a2fd-4710-8236-b21adf4d0831": {
+      "created": "2026-12-28T14:02:40.522887+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198838107739": {
+          "name": "ULTRADARKSHADOWPROMEGAKILLER777",
+          "rating": -17.8,
+          "total": 15.2
+        },
+        "76561198983778721": {
+          "name": "Nebunulajokuri777",
+          "rating": -9.8,
+          "total": -231.1
         }
       }
     },
