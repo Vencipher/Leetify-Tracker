@@ -3,9 +3,6 @@
     "76561198190033377": {
       "pending": {},
       "seen": [
-        "e255bd22-81f0-444d-a534-bd9daf47812e",
-        "ad4414ec-f652-4b5a-ab2f-681d718430ab",
-        "6e673a24-b264-4caf-9130-4163492a4f49",
         "0a93a2bd-c92a-4fb3-bbe8-c0e8df66663c",
         "718813c5-cebb-4c1e-a659-4f28f07cdd33",
         "5b96ac07-93fd-4780-b6b3-f19cec7abdbf",
@@ -202,10 +199,13 @@
         "0fc221e8-ee9c-46cc-9917-e8dcf676427f",
         "e06bd2ab-c4a5-413e-8858-88a9ce3a9ca2",
         "dae53630-e85e-415c-9319-bb373a6ee22e",
-        "c1520a6a-c632-493b-8f2c-7ff13734c32c"
+        "c1520a6a-c632-493b-8f2c-7ff13734c32c",
+        "517561f2-0286-4973-b761-f91ffc05c75e",
+        "9efaeb76-f159-47ef-be25-8476de2b308f",
+        "27f26718-4ca1-45d6-a4df-adad13fdb5c6"
       ],
       "since": "2026-10-29",
-      "total": 457.1,
+      "total": 460.9,
       "wingman_total": 159.0
     },
     "76561198435523362": {
@@ -329,10 +329,11 @@
         "ea44a693-738a-4355-961c-012f05146986",
         "29e42661-136d-4191-ad29-4e1edc691234",
         "dae53630-e85e-415c-9319-bb373a6ee22e",
-        "c1520a6a-c632-493b-8f2c-7ff13734c32c"
+        "c1520a6a-c632-493b-8f2c-7ff13734c32c",
+        "517561f2-0286-4973-b761-f91ffc05c75e"
       ],
       "since": "2026-10-29",
-      "total": -8.9,
+      "total": 0.9,
       "wingman_total": -3.4
     },
     "76561198838107739": {
@@ -544,10 +545,11 @@
         "dd9a99de-120e-45d7-ada4-8347e86d3c2e",
         "1df9a4c0-1cab-48b6-83e5-2dc4a3dc7eb6",
         "dae53630-e85e-415c-9319-bb373a6ee22e",
-        "c1520a6a-c632-493b-8f2c-7ff13734c32c"
+        "c1520a6a-c632-493b-8f2c-7ff13734c32c",
+        "517561f2-0286-4973-b761-f91ffc05c75e"
       ],
       "since": "2026-10-29",
-      "total": -12.2,
+      "total": -15.0,
       "wingman_total": 0.0
     }
   },
@@ -609,6 +611,19 @@
         }
       }
     },
+    "27f26718-4ca1-45d6-a4df-adad13fdb5c6": {
+      "created": "2026-12-28T00:00:04.083994+00:00",
+      "map": "de_mirage",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": -4.3,
+          "total": 460.9
+        }
+      }
+    },
     "29e42661-136d-4191-ad29-4e1edc691234": {
       "created": "2026-12-27T00:00:21.194605+00:00",
       "map": "de_inferno",
@@ -650,6 +665,29 @@
           "name": "Tudor",
           "rating": 8.3,
           "total": 418.9
+        }
+      }
+    },
+    "517561f2-0286-4973-b761-f91ffc05c75e": {
+      "created": "2026-12-28T00:00:04.083917+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 6.1,
+          "total": 463.2
+        },
+        "76561198435523362": {
+          "name": "Siddoru",
+          "rating": 9.8,
+          "total": 0.9
+        },
+        "76561199226839952": {
+          "name": "Radu",
+          "rating": -2.8,
+          "total": -15.0
         }
       }
     },
@@ -772,6 +810,19 @@
           "name": "ULTRADARKSHADOWPROMEGAKILLER777",
           "rating": 10.1,
           "total": 38.9
+        }
+      }
+    },
+    "9efaeb76-f159-47ef-be25-8476de2b308f": {
+      "created": "2026-12-28T00:00:04.083960+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 2.0,
+          "total": 465.2
         }
       }
     },
