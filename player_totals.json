@@ -598,19 +598,6 @@
         }
       }
     },
-    "147be883-174d-4933-b265-eea6e05afdd3": {
-      "created": "2026-12-26T00:25:38.275434+00:00",
-      "map": "de_inferno",
-      "message_id": null,
-      "mode": "wingman",
-      "players": {
-        "76561198838107739": {
-          "name": "ULTRADARKSHADOWPROMEGAKILLER777",
-          "rating": 32.0,
-          "total": 28.8
-        }
-      }
-    },
     "27f26718-4ca1-45d6-a4df-adad13fdb5c6": {
       "created": "2026-12-28T00:00:04.083994+00:00",
       "map": "de_mirage",
@@ -740,19 +727,6 @@
           "name": "Tudor",
           "rating": -0.1,
           "total": 436.7
-        }
-      }
-    },
-    "97892b57-4939-49f1-96bd-d4c19d8823f3": {
-      "created": "2026-12-26T00:25:38.275476+00:00",
-      "map": "de_nuke",
-      "message_id": null,
-      "mode": "wingman",
-      "players": {
-        "76561198838107739": {
-          "name": "ULTRADARKSHADOWPROMEGAKILLER777",
-          "rating": 10.1,
-          "total": 38.9
         }
       }
     },
