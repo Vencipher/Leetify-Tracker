@@ -560,24 +560,6 @@
     }
   },
   "scoreboards": {
-    "07da00ce-a587-4739-adf4-c2c42f774228": {
-      "created": "2026-12-26T20:28:33.436664+00:00",
-      "map": "de_inferno",
-      "message_id": "1586480871400149174",
-      "mode": "wingman",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": -9.6,
-          "total": 184.3
-        },
-        "76561198435523362": {
-          "name": "Siddoru",
-          "rating": 3.7,
-          "total": -5.2
-        }
-      }
-    },
     "0fc221e8-ee9c-46cc-9917-e8dcf676427f": {
       "created": "2026-12-27T18:34:34.122101+00:00",
       "map": "de_dust2",
