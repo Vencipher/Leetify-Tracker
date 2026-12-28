@@ -3,7 +3,6 @@
     "76561198190033377": {
       "pending": {},
       "seen": [
-        "5b96ac07-93fd-4780-b6b3-f19cec7abdbf",
         "c9b6c4e8-11bc-4da5-a1c1-f2bd6b5c3dcf",
         "408da58a-2ba9-4728-b219-215fca2f8510",
         "2bea0805-deb1-4aa4-a2b0-a0d94783c171",
@@ -202,11 +201,12 @@
         "9efaeb76-f159-47ef-be25-8476de2b308f",
         "27f26718-4ca1-45d6-a4df-adad13fdb5c6",
         "15c75af5-7d46-4393-96aa-a3fffe3a325c",
-        "9091f085-c22a-4eaf-a453-64feb402cf0f"
+        "9091f085-c22a-4eaf-a453-64feb402cf0f",
+        "9b151a20-252f-44ae-b7ff-46430e3df255"
       ],
       "since": "2026-10-29",
       "total": 471.5,
-      "wingman_total": 159.0
+      "wingman_total": 173.3
     },
     "76561198435523362": {
       "pending": {},
@@ -714,6 +714,19 @@
           "name": "Tudor",
           "rating": 1.1,
           "total": 471.5
+        }
+      }
+    },
+    "9b151a20-252f-44ae-b7ff-46430e3df255": {
+      "created": "2026-12-28T02:25:44.415892+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "wingman",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": 14.3,
+          "total": 173.3
         }
       }
     },
