@@ -529,10 +529,17 @@
         "4fce5b37-c9aa-429b-ae9b-93d1ca6732a4",
         "26db52bb-b91b-4b49-939e-5dcd62c50b0b",
         "6a565dd2-7656-442e-acf0-ae477b158957",
-        "1c056a23-5a6e-44a1-adf9-98998df47fa8"
+        "1c056a23-5a6e-44a1-adf9-98998df47fa8",
+        "02d57851-823e-48cf-a05c-7bfc3337067a",
+        "a1544353-ec80-40a2-b801-63869ab12167",
+        "3cf05da8-1cb1-40e5-94c2-1529a562fae3",
+        "2c580681-06b1-48eb-bad5-85af7e92957b",
+        "c8d035e9-8892-4854-bd63-91de32c2e32b",
+        "1ed6c694-0a74-433d-8fa7-7fcdbed654c4",
+        "7f6b6fbd-38a3-4711-93af-6b47e0085a81"
       ],
       "since": "2026-10-29",
-      "total": 43.8,
+      "total": 96.9,
       "wingman_total": 28.1
     },
     "76561199226839952": {
@@ -560,6 +567,19 @@
     }
   },
   "scoreboards": {
+    "02d57851-823e-48cf-a05c-7bfc3337067a": {
+      "created": "2026-12-29T00:00:21.905625+00:00",
+      "map": "de_cache",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": 13.3,
+          "total": 57.1
+        }
+      }
+    },
     "0fc221e8-ee9c-46cc-9917-e8dcf676427f": {
       "created": "2026-12-27T18:34:34.122101+00:00",
       "map": "de_dust2",
@@ -583,6 +603,19 @@
           "name": "Tudor",
           "rating": 9.5,
           "total": 470.4
+        }
+      }
+    },
+    "1ed6c694-0a74-433d-8fa7-7fcdbed654c4": {
+      "created": "2026-12-29T00:00:21.905783+00:00",
+      "map": "de_mirage",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": 3.0,
+          "total": 89.6
         }
       }
     },
@@ -617,6 +650,19 @@
         }
       }
     },
+    "2c580681-06b1-48eb-bad5-85af7e92957b": {
+      "created": "2026-12-29T00:00:21.905729+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": -5.1,
+          "total": 73.1
+        }
+      }
+    },
     "3cdf6cca-52de-408a-adf8-2a3d76af450d": {
       "created": "2026-12-28T02:59:29.610227+00:00",
       "map": "de_dust2",
@@ -627,6 +673,19 @@
           "name": "Tudor",
           "rating": 3.6,
           "total": 475.1
+        }
+      }
+    },
+    "3cf05da8-1cb1-40e5-94c2-1529a562fae3": {
+      "created": "2026-12-29T00:00:21.905705+00:00",
+      "map": "de_mirage",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": 20.0,
+          "total": 78.2
         }
       }
     },
@@ -728,6 +787,19 @@
         }
       }
     },
+    "7f6b6fbd-38a3-4711-93af-6b47e0085a81": {
+      "created": "2026-12-29T00:00:21.905805+00:00",
+      "map": "de_cache",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": 7.3,
+          "total": 96.9
+        }
+      }
+    },
     "9091f085-c22a-4eaf-a453-64feb402cf0f": {
       "created": "2026-12-28T02:03:50.352726+00:00",
       "map": "de_dust2",
@@ -767,6 +839,19 @@
         }
       }
     },
+    "a1544353-ec80-40a2-b801-63869ab12167": {
+      "created": "2026-12-29T00:00:21.905676+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": 1.1,
+          "total": 58.2
+        }
+      }
+    },
     "c1520a6a-c632-493b-8f2c-7ff13734c32c": {
       "created": "2026-12-27T20:34:36.203450+00:00",
       "map": "de_cache",
@@ -787,6 +872,19 @@
           "name": "Radu",
           "rating": -5.4,
           "total": -12.2
+        }
+      }
+    },
+    "c8d035e9-8892-4854-bd63-91de32c2e32b": {
+      "created": "2026-12-29T00:00:21.905751+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": 13.5,
+          "total": 86.6
         }
       }
     },
