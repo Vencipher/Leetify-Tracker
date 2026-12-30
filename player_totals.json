@@ -890,29 +890,6 @@
           "total": 506.7
         }
       }
-    },
-    "eb520246-7735-460b-aa6b-558eb824559c": {
-      "created": "2026-12-28T18:32:36.183056+00:00",
-      "map": "de_dust2",
-      "message_id": "1587176469405241385",
-      "mode": "standard",
-      "players": {
-        "76561198190033377": {
-          "name": "Tudor",
-          "rating": 5.8,
-          "total": 483.7
-        },
-        "76561198838107739": {
-          "name": "ULTRADARKSHADOWPROMEGAKILLER777",
-          "rating": -3.1,
-          "total": -22.3
-        },
-        "76561199226839952": {
-          "name": "Radu",
-          "rating": -6.6,
-          "total": -26.4
-        }
-      }
     }
   }
 }
