@@ -549,10 +549,11 @@
         "3669201c-bd96-4fad-824d-49a18af6d146",
         "62d0bd89-7cba-4422-886d-f23555ca2dcd",
         "e0dde151-e2e3-445c-a5b8-1ea50d48792e",
-        "63ac770a-0201-4dd7-b046-7edc04a31cda"
+        "63ac770a-0201-4dd7-b046-7edc04a31cda",
+        "0c2d5330-df44-4ad5-99d1-36734238184e"
       ],
       "since": "2026-10-29",
-      "total": 101.4,
+      "total": 107.6,
       "wingman_total": 28.1
     },
     "76561199226839952": {
@@ -595,6 +596,19 @@
           "name": "Siddoru",
           "rating": -4.0,
           "total": -15.5
+        }
+      }
+    },
+    "0c2d5330-df44-4ad5-99d1-36734238184e": {
+      "created": "2026-12-31T00:58:34.774353+00:00",
+      "map": "de_anubis",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": 6.2,
+          "total": 107.6
         }
       }
     },
