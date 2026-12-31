@@ -548,10 +548,11 @@
         "baad35db-a57a-423b-b003-1c9369618300",
         "3669201c-bd96-4fad-824d-49a18af6d146",
         "62d0bd89-7cba-4422-886d-f23555ca2dcd",
-        "e0dde151-e2e3-445c-a5b8-1ea50d48792e"
+        "e0dde151-e2e3-445c-a5b8-1ea50d48792e",
+        "63ac770a-0201-4dd7-b046-7edc04a31cda"
       ],
       "since": "2026-10-29",
-      "total": 100.3,
+      "total": 101.4,
       "wingman_total": 28.1
     },
     "76561199226839952": {
@@ -687,6 +688,19 @@
           "name": "Bendeac Adevaratu",
           "rating": -2.2,
           "total": 103.1
+        }
+      }
+    },
+    "63ac770a-0201-4dd7-b046-7edc04a31cda": {
+      "created": "2026-12-31T00:14:31.671737+00:00",
+      "map": "de_nuke",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": 1.1,
+          "total": 101.4
         }
       }
     },
