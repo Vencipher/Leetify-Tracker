@@ -3,7 +3,6 @@
     "76561198190033377": {
       "pending": {},
       "seen": [
-        "600f05d4-9dfc-4cd9-a033-4a0dda6b78fc",
         "dcd0beb7-6767-44bf-be29-1439abe08997",
         "c517d861-992a-4b30-88e7-5961af4da3d9",
         "ac50ae2c-548f-480c-b84b-3e6d4706aa8a",
@@ -202,10 +201,11 @@
         "b8ef7b3a-ebed-4230-a4da-d13bc6170a91",
         "b439b11e-e5a2-4864-9e14-dcbefd77b537",
         "8e5ec386-728b-4268-ab93-c245af480002",
-        "d75e2400-f66f-4b5b-b4d4-dd197ccd96d8"
+        "d75e2400-f66f-4b5b-b4d4-dd197ccd96d8",
+        "6c5d94d3-9ce4-4299-89c1-cf0bb277b243"
       ],
       "since": "2026-10-29",
-      "total": 515.0,
+      "total": 509.0,
       "wingman_total": 191.2
     },
     "76561198435523362": {
@@ -558,10 +558,11 @@
         "63ac770a-0201-4dd7-b046-7edc04a31cda",
         "0c2d5330-df44-4ad5-99d1-36734238184e",
         "4445566d-f3da-4a93-991e-6ccfcc8f3aaf",
-        "f03e679a-c68c-4b7d-8dbe-e0a43f9635e4"
+        "f03e679a-c68c-4b7d-8dbe-e0a43f9635e4",
+        "0c288d05-e297-4668-a0d6-6eb1020a50e7"
       ],
       "since": "2026-10-29",
-      "total": 115.2,
+      "total": 119.7,
       "wingman_total": 28.1
     },
     "76561199226839952": {
@@ -589,6 +590,19 @@
     }
   },
   "scoreboards": {
+    "0c288d05-e297-4668-a0d6-6eb1020a50e7": {
+      "created": "2027-01-02T00:00:05.183838+00:00",
+      "map": "de_inferno",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561199033222316": {
+          "name": "Bendeac Adevaratu",
+          "rating": 4.5,
+          "total": 119.7
+        }
+      }
+    },
     "0c2d5330-df44-4ad5-99d1-36734238184e": {
       "created": "2026-12-31T00:58:34.774353+00:00",
       "map": "de_anubis",
@@ -674,6 +688,19 @@
           "name": "Bendeac Adevaratu",
           "rating": 1.1,
           "total": 101.4
+        }
+      }
+    },
+    "6c5d94d3-9ce4-4299-89c1-cf0bb277b243": {
+      "created": "2027-01-02T00:00:05.183761+00:00",
+      "map": "de_dust2",
+      "message_id": null,
+      "mode": "standard",
+      "players": {
+        "76561198190033377": {
+          "name": "Tudor",
+          "rating": -6.0,
+          "total": 509.0
         }
       }
     },
