@@ -604,19 +604,6 @@
         }
       }
     },
-    "0c2d5330-df44-4ad5-99d1-36734238184e": {
-      "created": "2026-12-31T00:58:34.774353+00:00",
-      "map": "de_anubis",
-      "message_id": null,
-      "mode": "standard",
-      "players": {
-        "76561199033222316": {
-          "name": "Bendeac Adevaratu",
-          "rating": 6.2,
-          "total": 107.6
-        }
-      }
-    },
     "190be89a-9b34-4e02-812e-821bd374cfa2": {
       "created": "2026-12-31T15:51:28.767486+00:00",
       "map": "de_inferno",
